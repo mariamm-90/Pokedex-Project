@@ -20,7 +20,7 @@ def print_names_language(pokedex_data):
 
 # Develop a function that creates a new list of pokemon based on the type the user searched for. If no pokemon was found of that type inform the user
 """ def find_by_type(pokedex_data):
-    search_type = input("Enter pokemon type (e.g., fire, water, grass)").capitalize()
+    search_type = input("enter pokemon type (e.g., fire, water, grass)").capitalize()
     found_pokemon = []
     
     for pokemon in pokedex_data:
