@@ -32,6 +32,9 @@ def print_names_language(pokedex_data):
     else:
         print(found_pokemon) """
 
+for pokemon in data:
+    print
+
 
 #Develop a function to find all pokemon matching the name the user searched for. Ex. if "Char" return Charmander, Charmeleon and Charizard. Make the user aware if no pokemon was found. 
 """ def find_by_name(pokedex_data):
