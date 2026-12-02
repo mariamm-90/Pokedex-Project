@@ -19,7 +19,7 @@ def print_names_language(pokedex_data):
 
 
 # Develop a function that creates a new list of pokemon based on the type the user searched for. If no pokemon was found of that type inform the user
-""" def find_by_type(pokedex_data):
+def find_by_type(pokedex_data):
     search_type = input("enter pokemon type (e.g., fire, water, grass)").capitalize()
     found_pokemon = []
     
@@ -30,7 +30,7 @@ def print_names_language(pokedex_data):
     if (found_pokemon) == 0:
         print("no Pokemon found of that type")
     else:
-        print(found_pokemon) """
+        print(found_pokemon)
 
 for pokemon in data:
     print
@@ -43,4 +43,6 @@ def find_by_name(pokedex_data):
 
 
 #Based on user input, show all moves that a pokemon could learn based on their type. For example, if Charizard is fire/fyling, show all fire and flying moves. HINT import the moves.json file too!
-
+import json
+pokemove = open("./moves.json", encoding="utf8")
+data = json.load(pokemove)
