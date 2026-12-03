@@ -46,3 +46,6 @@ def find_by_name(pokedex_data):
 import json
 pokemove = open("./moves.json", encoding="utf8")
 data = json.load(pokemove)
+
+def poke_moves(pokedex_data):
+    

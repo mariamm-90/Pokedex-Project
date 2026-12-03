@@ -40,3 +40,41 @@ for order in data:
     for items in order['ietms']:
         if "electronics" in item['tags']:
             print(order)
+
+
+# ------------------------------------------------------------
+# Q1. Filtering and counting (nested lists)
+# Print the order name, sku, and price of every item with a
+# price greater than 50. Then print how many items there were.
+# ------------------------------------------------------------
+
+
+
+
+# ------------------------------------------------------------
+# Q2. Accumulator
+# Calculate and print the average "weight" of all the items.
+# Round the answer to 2 decimal places.
+# Hint: look closely at the "weight" values. Does every item
+# have a weight? What type of data is weight stored as?
+# ------------------------------------------------------------
+
+
+
+
+# ------------------------------------------------------------
+# Q3. Finding the maximum
+# Print the sku of the most expensive item, its price, and the
+# name of the order it belongs to.
+# ------------------------------------------------------------
+
+
+
+
+# ------------------------------------------------------------
+# Q4. Counting with a dictionary
+# Each item has a "tags" list (for example, ["fragile", "gift"]).
+# Build a dictionary that counts how many times each tag
+# appears across ALL the items in ALL the orders.
+# Print the dictionary at the end.
+# ------------------------------------------------------------
