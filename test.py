@@ -38,7 +38,7 @@ data = [
 
 for order in data:
     for items in order['ietms']:
-        if "electronics" in item['tags']:
+        if "electronics" in items['tags']:
             print(order)
 
 
